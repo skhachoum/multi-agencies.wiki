@@ -1,1 +1,0 @@
-Multi-agencies est basé sur une [free template](https://github.com/BlackrockDigital/startbootstrap-agency) et ce projet reste dans le cadre d'apprentissage donc il y a encore du travail à faire.
